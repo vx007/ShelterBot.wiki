@@ -1,1 +1,1 @@
-Welcome to the ShelterBot wiki!
+Привет
